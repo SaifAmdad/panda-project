@@ -1,0 +1,293 @@
+* {
+  padding: 0;
+  margin: 0;
+}
+.container {
+  width: 90%;
+  margin: 0 auto;
+}
+
+section {
+  margin: 120px 0;
+}
+
+.section-title {
+  font-size: 50px;
+  font-family: "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande",
+    "Lucida Sans", Arial, sans-serif;
+}
+
+/* Header start here ================= */
+
+header {
+  height: 90px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+#logo > img {
+  height: 50px;
+}
+
+#hambergur {
+  /* background-color: yellow; */
+  cursor: pointer;
+}
+#hambergur > img {
+  height: 45px;
+}
+
+/* Header end here ================== */
+
+/* hero start ================================ */
+#hero {
+  margin: 20px 0;
+}
+.heroCard {
+  background-color: #fccdd5e3;
+  height: 38vw;
+  display: flex;
+  justify-content: space-between;
+  border-radius: 20px;
+  padding: 5px;
+  align-items: center;
+  flex-direction: row;
+}
+.heroLeft {
+  height: 100%;
+  width: 45%;
+  margin-left: 6%;
+  padding-top: 15%;
+}
+.heroLeft h1 {
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 1000;
+  font-size: 4vw;
+  padding: 10px 0;
+}
+.heroLeft p {
+  font-size: 1.7vw;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  padding: 10px 0;
+}
+
+.heroLeft h2 {
+  color: #f12a6d;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  margin-top: 2vw;
+  font-size: 4vw;
+}
+.heroLeft button {
+  background-color: #f12a6d;
+  font-size: 2vw;
+  color: white;
+  padding: 1vw 2vw;
+  border-radius: 5px;
+  border: none;
+}
+
+.heroRight {
+  /* height: 80%; */
+  /* background-color: red; */
+  width: 48%;
+}
+.heroRight > img {
+  /* height: 80%; */
+  padding: 10px 40px;
+  width: 80%;
+}
+/* hero end ================================ */
+
+/* category start ================================== */
+
+.category-container {
+  display: flex;
+  justify-content: space-between;
+  margin: 25px 0;
+}
+.category-card {
+  height: 8vw;
+  width: 28%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 15px;
+  border-radius: 10px;
+}
+.category-card h3 {
+  color: white;
+  font-size: 4vw;
+  padding-left: 3vw;
+}
+.category-card img {
+  height: 90%;
+  padding: 0 3vw;
+}
+
+/* category end ================================== */
+/* Shoes start ======================= */
+.item-container {
+  display: flex;
+  justify-content: space-between;
+  margin: 25px 0;
+}
+.item-card {
+  text-align: center;
+  width: 28%;
+  padding: 15px 10px;
+  border: 1px solid black;
+  border-radius: 10px;
+}
+
+.item-card img {
+  width: 80%;
+  margin: 25px auto;
+  height: 20dvw;
+}
+.item-card h2 {
+  margin: 10px 0;
+}
+.item-card p {
+  margin: 10px 0;
+}
+.item-card button {
+  width: max-content;
+  padding: 10px 15px;
+  color: white;
+  background-color: black;
+  border-radius: 10px;
+  margin: 10px auto;
+  cursor: pointer;
+}
+/* Shoes end ======================= */
+
+/* newsletter start ------------------------ */
+.newsletter {
+  margin-top: 150px;
+  background-color: #facbd3;
+  display: grid;
+  grid-template-columns: auto;
+  text-align: center;
+  padding: 15vw 0;
+}
+.newsletter h1 {
+  padding: 5px 0;
+  font-size: 3.3vw;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.newsletter p {
+  margin: 10px 0;
+  font-size: 2.2vw;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.newsletter form {
+  margin: 10px 0;
+}
+.newsletter form > input {
+  padding: 15px 25px;
+  width: 40vw;
+  font-size: 2vw;
+  border-radius: 10px 0 0 10px;
+  border: none;
+}
+.newsletter form button {
+  font-size: 2vw;
+  padding: 15px 20px;
+  background-color: #f12a6d;
+  border-radius: 0 10px 10px 0;
+  border: none;
+}
+/* newsletter end ------------------------ */
+
+/* Media quary ================= */
+@media (max-width: 960px) {
+  .section-title {
+    text-align: center;
+    margin: 20px auto;
+  }
+  .item-container {
+    display: block;
+    margin: 25px 0;
+  }
+  .item-card {
+    width: 40vw;
+    margin: 35px auto;
+    padding: 15px 10px;
+    border: 1px solid black;
+  }
+  .item-card img {
+    width: 80%;
+    margin: 25px auto;
+  }
+}
+@media (max-width: 640px) {
+  /* hero start ================== */
+  .heroCard {
+    flex-direction: column-reverse;
+    height: 128vw;
+  }
+  .heroRight {
+    width: 90%;
+    margin-top: 15px;
+  }
+  .heroLeft {
+    width: 80%;
+    padding: 0;
+    margin: 0 auto;
+  }
+  .heroLeft h1 {
+    font-size: 7vw;
+    padding: 15px 0 1px 0;
+  }
+  .heroLeft p {
+    font-size: 3.5vw;
+  }
+  .heroLeft h2 {
+    font-size: 8vw;
+    margin-top: 1vw;
+  }
+  .heroLeft button {
+    width: 23vw;
+    font-size: 3.5vw;
+    padding: 5px;
+  }
+
+  /* hero end ======================== */
+
+  /* Category start  */
+  .category-container {
+    display: block;
+  }
+  .category-card {
+    height: 12vw;
+    width: 90%;
+    margin: 15px auto;
+  }
+  .category-card h3 {
+    font-size: 6vw;
+    padding-left: 3vw;
+  }
+  .category-card img {
+    height: 90%;
+    padding: 0 3vw;
+  }
+  /* Category end */
+
+  /*  */
+
+  .item-card {
+    width: 55vw;
+  }
+
+  .newsletter form input {
+    display: block;
+    margin: 10px auto;
+    border-radius: 10px;
+  }
+  .newsletter form button {
+    display: block;
+    margin: 0 auto;
+    border-radius: 10px;
+  }
+}
